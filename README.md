@@ -18,11 +18,13 @@ Unter **[Releases](../../releases/latest)** die Datei `BigPacePotato-Setup-x.y.z
 
 ## Lizenz
 
-- Diktat, Meeting und PacePotato können 14 Tage gratis getestet werden.
-- Danach braucht es einen Lizenzschlüssel. Dazu im Launcher unter «Lizenzen» den Geräte-Code kopieren und an Edin Schmid senden.
-- Der Diktat-Server läuft nur mit Firmen-Lizenz (keine Testversion).
+- Diktat, Meeting und PacePotato sind gratis, privat und im Betrieb. Keine Testzeit, kein Schlüssel (ab Version 0.5.0).
+- Der Diktat-Server läuft nur mit Firmen-Lizenz (Preis auf Anfrage über [bigpacepotato.com](https://bigpacepotato.com/#kontakt)).
+- Freiwillige Spenden: [bigpacepotato.com/#spenden](https://bigpacepotato.com/#spenden)
+- Echtheit prüfen (Prüfsumme, Virenprüfung, alle Internetverbindungen): [bigpacepotato.com/sicherheit](https://bigpacepotato.com/sicherheit)
 
-© Edin Schmid. Alle Rechte vorbehalten. Weitergeben, Verändern und Zurückübersetzen sind ohne schriftliche Erlaubnis nicht gestattet.
+© Edin Schmid. Alle Rechte vorbehalten. Es gelten die Nutzungsbedingungen im Setup (LIZENZ.md): Verändern, Zurückentwickeln
+und Verkaufen sind nicht gestattet. Unverändert und gratis darf das Setup weitergegeben werden.
 
 Mitgelieferte Bausteine anderer Hersteller stehen unter ihren eigenen Lizenzen (MIT, BSD, Apache 2.0 u. a.). Die Hinweise dazu werden mit dem Programm installiert.
 
