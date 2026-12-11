@@ -2,6 +2,13 @@
 
 Downloads: [Releases](../../releases). Prüfsummen und Virenprüfung: [bigpacepotato.com/sicherheit](https://bigpacepotato.com/sicherheit).
 
+## 0.5.1 (2026-12-11)
+
+- **Diktat:** KI-Glätten verliert keinen Text mehr. Ctrl+Alt und Ctrl+Shift funktionieren richtig, AltGr-Zeichen (z. B. @) starten kein Diktat mehr. Der Kreis erscheint auf dem Bildschirm unter der Maus. Eine beschädigte Einstellungsdatei verhindert den Start nicht mehr.
+- **Training über Nacht** funktioniert wieder.
+- **PacePotato:** Mit Strg+Alt getippte Zeichen erscheinen nie in der Anleitung; Bilder für die KI immer mit Schwärzungen.
+- **Setup:** Updates räumen alte Programmdateien weg; die Deinstallation behält das eigene trainierte Modell.
+
 ## 0.5.0 (2026-12-10)
 
 - **Gratis:** Diktat, Meeting und PacePotato sind gratis, ohne Testzeit und ohne Schlüssel. Nur der Diktat-Server braucht eine Firmen-Lizenz. Freiwillig unterstützen: Launcher > Lizenzen > «Spenden».
