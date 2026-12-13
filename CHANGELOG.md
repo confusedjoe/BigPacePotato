@@ -2,6 +2,12 @@
 
 Downloads: [Releases](../../releases). Prüfsummen und Virenprüfung: [bigpacepotato.com/sicherheit](https://bigpacepotato.com/sicherheit).
 
+## 0.5.2 (2026-12-13)
+
+- **Diktat:** Der Kreis reagiert auch auf einem zweiten Bildschirm mit anderer Windows-Skalierung an der richtigen Stelle.
+- **Diktat-Server (Handy):** Verbindungsunterbrüche und abgebrochene Uploads kosten keine Besprechung mehr, Abschnitte werden erneut gesendet, aber nie doppelt. Ein hängendes Handy blockiert den Server nicht. Nach «Neue PIN» kommt das Handy zur Anmeldung zurück. Gleiche Titel überschreiben sich nicht. PC-Namen mit Umlaut funktionieren.
+- **Versionsnummern** von Diktat-Server und Meeting korrigiert.
+
 ## 0.5.1 (2026-12-11)
 
 - **Diktat:** KI-Glätten verliert keinen Text mehr. Ctrl+Alt und Ctrl+Shift funktionieren richtig, AltGr-Zeichen (z. B. @) starten kein Diktat mehr. Der Kreis erscheint auf dem Bildschirm unter der Maus. Eine beschädigte Einstellungsdatei verhindert den Start nicht mehr.
